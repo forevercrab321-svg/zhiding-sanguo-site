@@ -34,3 +34,5 @@ Pages serve the **`gh-pages`** branch, which `.github/workflows/web.yml` in the 
 to its `main`: these pages from `docs/release/site/` plus the Godot Web export under `play/`
 (`tools/release/web_site.py`). Edit the pages in the game repository, never on `gh-pages` (each deploy replaces it).
 The `main` branch of the site repo is only a fallback copy.
+
+`privacy.html` is copied from `docs/release/site/privacy.html` in the game repository. Change it there first, and update the effective date in both languages.
